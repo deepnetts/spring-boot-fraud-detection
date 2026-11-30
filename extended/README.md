@@ -1,4 +1,4 @@
-# Fraud Detection with Deep Netts: Extended Example
+# Fraud Detection with Spring Boot and Deep Netts: Extended Example
 
 A Java proof of concept that scores card transactions for fraud through a REST API, using a feed-forward neural network trained with [Deep Netts](https://www.deepnetts.com). This extended example covers the full machine learning lifecycle. For the smallest complete integration, start with the [minimal example](../minimal/README.md). The [repository README](../README.md) compares the two.
 

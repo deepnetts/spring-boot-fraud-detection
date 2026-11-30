@@ -1,4 +1,4 @@
-# Fraud Detection with Deep Netts
+# Fraud Detection with Spring Boot and Deep Netts
 
 This repository contains two Spring Boot examples that use a [Deep Netts](https://www.deepnetts.com) neural network to
 detect card fraud. Both train on synthetic data, run locally and need no external services.

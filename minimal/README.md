@@ -1,4 +1,4 @@
-# Fraud Detection with Deep Netts: Minimal Example
+# Fraud Detection with Spring Boot and Deep Netts: Minimal Example
 
 This example shows the essential workflow for detecting card fraud with a Deep Netts neural network inside a Spring
 Boot application. It reads labelled transactions from a CSV file, trains a network on the first start, evaluates it,
